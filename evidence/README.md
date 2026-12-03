@@ -8,3 +8,14 @@ On 27 October 2026 all 12 blood-stage fits (RGB at learning rates 0.001 and 0.01
 - `execution_log.txt`, `reproduction_training_log_*.txt`: raw logs, unedited (they use the notebook's earlier file name).
 
 The model binaries are kept outside the repository. The training cell does not touch the test split.
+
+## Final run, 3 December 2026 (`final_run_20261203/`)
+
+The integrated course notebook was run end to end on a Colab Tesla T4. It refitted all 12 blood-stage heads from scratch (training log 08:17:49 UTC onward) and recomputed the 512 validation and test CNN scores on the GPU.
+
+- `rgb_*.json`, `gray_*.json`, `rgb_occlusion_*.json`: per-fit receipts, all with `"device": "cuda"`.
+- `validation_comparison.json`: refitted versus saved validation losses. The largest absolute difference is 4.4e-08 (a newer torch/CUDA build than the October run, so not bit-identical).
+- `summary.json`: run summary, including the GPU re-inference check (largest score difference 2.4e-06, identical predicted labels).
+- `reproduction_training_log_*.txt`: raw training log, unedited.
+
+The reported results still use the saved models; this run is a reproduction check.

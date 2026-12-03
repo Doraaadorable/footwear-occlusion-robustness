@@ -1,0 +1,74 @@
+[
+  {
+    "fit": "gray_lr0.01_seed0",
+    "formal_val_loss": 0.0013975440979932274,
+    "reproduced_val_loss": 0.0013975539155955431,
+    "abs_diff": 9.817602315744661e-09
+  },
+  {
+    "fit": "gray_lr0.01_seed1",
+    "formal_val_loss": 0.00872713639707353,
+    "reproduced_val_loss": 0.008727143617368954,
+    "abs_diff": 7.220295424048562e-09
+  },
+  {
+    "fit": "gray_lr0.01_seed2",
+    "formal_val_loss": 0.0010459024153023472,
+    "reproduced_val_loss": 0.001045916853062659,
+    "abs_diff": 1.4437760311727596e-08
+  },
+  {
+    "fit": "rgb_lr0.001_seed0",
+    "formal_val_loss": 0.03210889485364927,
+    "reproduced_val_loss": 0.03210893743030153,
+    "abs_diff": 4.2576652259374015e-08
+  },
+  {
+    "fit": "rgb_lr0.001_seed1",
+    "formal_val_loss": 0.03885936397066497,
+    "reproduced_val_loss": 0.038859361992226685,
+    "abs_diff": 1.978438288197104e-09
+  },
+  {
+    "fit": "rgb_lr0.001_seed2",
+    "formal_val_loss": 0.030790045674751007,
+    "reproduced_val_loss": 0.03079005868660863,
+    "abs_diff": 1.3011857622619027e-08
+  },
+  {
+    "fit": "rgb_lr0.01_seed0",
+    "formal_val_loss": 0.0034884524290488593,
+    "reproduced_val_loss": 0.0034884530950624886,
+    "abs_diff": 6.660136292295504e-10
+  },
+  {
+    "fit": "rgb_lr0.01_seed1",
+    "formal_val_loss": 0.0045635867933075495,
+    "reproduced_val_loss": 0.004563609311230571,
+    "abs_diff": 2.2517923021873887e-08
+  },
+  {
+    "fit": "rgb_lr0.01_seed2",
+    "formal_val_loss": 0.0055078956610564965,
+    "reproduced_val_loss": 0.005507893173082924,
+    "abs_diff": 2.4879735728219887e-09
+  },
+  {
+    "fit": "rgb_occlusion_lr0.01_seed0",
+    "formal_val_loss": 0.005453451521562495,
+    "reproduced_val_loss": 0.005453434379908678,
+    "abs_diff": 1.7141653816873936e-08
+  },
+  {
+    "fit": "rgb_occlusion_lr0.01_seed1",
+    "formal_val_loss": 0.004988658872402501,
+    "reproduced_val_loss": 0.0049886409428192245,
+    "abs_diff": 1.7929583276399264e-08
+  },
+  {
+    "fit": "rgb_occlusion_lr0.01_seed2",
+    "formal_val_loss": 0.006452966479657046,
+    "reproduced_val_loss": 0.006452922786222446,
+    "abs_diff": 4.369343459958985e-08
+  }
+]

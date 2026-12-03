@@ -1,0 +1,9 @@
+{
+  "sha256": "fe45d2fea2915cb5109de1c0db4ca7d0981b0ce46b258aba846b0b110dce3da8",
+  "val_loss": 0.008727143617368954,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "variant": "gray",
+  "lr": 0.01,
+  "seed": 1
+}

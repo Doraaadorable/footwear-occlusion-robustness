@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "date": "2026-12-03",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "training_receipts": 12,
+  "all_receipts_device": "cuda",
+  "max_val_loss_abs_diff": 4.37e-08,
+  "inference_scores_recomputed": 512,
+  "max_inference_score_abs_diff": 2.4e-06,
+  "inference_labels_identical": true,
+  "formal_models_replaced": false,
+  "purpose": "Final course-submission run: reproduction check, not result selection."
+}

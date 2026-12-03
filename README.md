@@ -64,6 +64,7 @@ python -m pytest tests/
 
 - **Handiprint stage:** run end to end on a Tesla T4 (23 code cells). On 8 November 2026 it was retrained from scratch inside the occlusion-generalisation notebook. All 154 scans, re-downloaded from the public dataset, matched the manifest's SHA-256. The published test metrics, paired differences and shortcut-probe tables were reproduced exactly ([comparison](experiments/occlusion_generalization/outputs/handiprint_rerun_comparison.json)). See [the stage README](experiments/handiprint_gpu/).
 - **Blood stage:** on 27 October 2026 all 12 heads were retrained on a Tesla T4, matching the saved validation losses and model SHA-256 values exactly ([receipts](evidence/reproduction_check/)). The training and analysis cells are unchanged since that run (commit `89df652`).
+- **Final course submission:** on 3 December 2026 the integrated notebook (both stages) was run end to end on a Tesla T4. It refitted all 12 blood-stage heads (largest validation-loss difference from the saved fits 4.4e-08) and recomputed all 512 validation and test CNN scores on the GPU (largest difference 2.4e-06, identical labels) ([receipts](evidence/final_run_20261203/)). The integrated notebook and report were submitted to the course and are not part of this repository.
 
 ## Limitations
 
