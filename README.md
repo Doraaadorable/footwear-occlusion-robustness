@@ -4,6 +4,10 @@
 
 I study this with the public [ShoeCase](https://doi.org/10.25380/iastate.22814438.v1) dataset, using two shoe styles (Adidas Seeley and Nike Zoom Winflo 4) in clean ink "Handiprint" scans and in synthetic-blood impressions on tile. The two-class task is a testbed for evaluation and shortcut learning.
 
+![Example impressions and corruptions](assets/examples.png)
+
+*Top: the two classes in both recording media. Bottom: one Handiprint test impression under the training occluder and five held-out corruptions, with the test-set gain in balanced accuracy from occlusion-augmented training (augmented minus original, percentage points). Images from ShoeCase (Tibben et al., 2023, CC BY 4.0), cropped and processed as in the notebooks; figure made with [`scripts/make_readme_examples.py`](scripts/make_readme_examples.py).*
+
 ## Key findings
 
 | Investigation | Result (test set: 16 shoe pairs) | Interpretation |
